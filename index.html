@@ -30,6 +30,7 @@
         <a href="#hinh-anh">Hình ảnh</a>
         <a href="#bang-gia">Bảng giá</a>
         <a href="#cai-dat">Cài đặt</a>
+        <a href="#video-huong-dan">Video</a>
         <a href="#hoi-dap">Hỏi đáp</a>
         <a href="#lien-he">Liên hệ</a>
       </nav>
@@ -97,17 +98,25 @@
           </ul>
         </div>
 
-        <div class="hero-shot" id="heroShot" role="button" tabindex="0" aria-label="Phóng to ảnh giao diện chính">
+        <div class="hero-shot">
           <div class="shot-bar">
             <div class="shot-dots" aria-hidden="true">
               <span></span><span></span><span></span>
             </div>
             <span>Phần Mềm Hỗ Trợ Văn Phòng — Giao diện thực tế</span>
           </div>
-          <img src="images/trang-chu.webp" alt="Giao diện màn hình chính Phần Mềm Hỗ Trợ Văn Phòng" width="1366" height="800" loading="eager">
+          <div class="hero-shot-media">
+            <img id="heroShot" src="images/trang-chu.webp" alt="Giao diện màn hình chính Phần Mềm Hỗ Trợ Văn Phòng" width="1366" height="800" loading="eager" role="button" tabindex="0" aria-label="Phóng to ảnh giao diện chính">
+            <button type="button" class="hero-video-pill js-open-video" aria-label="Xem video hướng dẫn sử dụng trên YouTube">
+              <span class="play-dot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+              </span>
+              <span>Xem video hướng dẫn</span>
+            </button>
+          </div>
           <div class="hero-shot-cap">
             <span><strong>Hỗ trợ Sáng / Tối</strong> · Thu gọn khay hệ thống</span>
-            <span>Bấm để phóng to</span>
+            <span>Bấm ảnh để phóng to</span>
           </div>
         </div>
       </div>
@@ -394,6 +403,30 @@
           </div>
         </div>
 
+        <div class="video-card" id="video-huong-dan">
+          <div class="video-card-head">
+            <div>
+              <span class="video-badge">Video hướng dẫn</span>
+              <h3>Hướng dẫn sử dụng Phần mềm hỗ trợ văn phòng v1.1.3</h3>
+              <p>Xem trực quan từng thao tác cài đặt, dùng Word/Excel Add-in, Trợ lý AI, PDF và Quản lý công việc.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="https://youtu.be/WlJIF9uPVGE" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Mở trên YouTube
+            </a>
+          </div>
+          <div class="video-stage" id="inlineVideoStage" data-video-id="WlJIF9uPVGE">
+            <button type="button" class="video-facade" id="inlineVideoPlayBtn" aria-label="Phát video Hướng dẫn sử dụng Phần mềm hỗ trợ văn phòng v1.1.3">
+              <img id="inlineVideoThumb" src="https://i.ytimg.com/vi/WlJIF9uPVGE/maxresdefault.jpg" alt="Ảnh bìa video Hướng dẫn sử dụng Phần mềm hỗ trợ văn phòng v1.1.3" loading="lazy">
+              <span class="video-scrim" aria-hidden="true"></span>
+              <span class="video-play-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+              </span>
+              <span class="video-play-label">Bấm để phát video hướng dẫn</span>
+            </button>
+          </div>
+        </div>
+
         <div class="docs-grid">
           <a class="doc-card" href="docs/HuongDanSuDung.pdf" target="_blank" rel="noopener noreferrer">
             <div class="doc-left">
@@ -531,6 +564,7 @@
       </div>
       <div class="foot-links">
         <a class="js-dl" href="https://github.com/HungLT04/phan-mem-ho-tro-van-phong/releases/download/v1.1.3/PhanMemHoTroVanPhong_ThuongMai_1.1.3_x64-setup.exe">Tải về</a>
+        <a href="https://youtu.be/WlJIF9uPVGE" target="_blank" rel="noopener noreferrer">Video hướng dẫn</a>
         <a href="docs/HuongDanSuDung.pdf" target="_blank" rel="noopener noreferrer">Hướng dẫn PDF</a>
         <a href="docs/HuongDanLayAPIKey.pdf" target="_blank" rel="noopener noreferrer">Lấy API Key AI</a>
         <a href="https://github.com/HungLT04/phan-mem-ho-tro-van-phong/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
@@ -604,6 +638,20 @@
         <button type="button" class="modal-close" data-close-modal aria-label="Đóng ảnh phóng to">×</button>
       </div>
       <img id="lightboxImg" src="images/trang-chu.webp" alt="Ảnh phóng to giao diện phần mềm">
+    </div>
+  </div>
+
+  <!-- Modal: YouTube Video Player -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-card">
+      <div class="lightbox-bar">
+        <span id="videoModalTitle">Hướng dẫn sử dụng Phần mềm hỗ trợ văn phòng v1.1.3</span>
+        <div class="video-modal-actions">
+          <a class="video-modal-yt" href="https://youtu.be/WlJIF9uPVGE" target="_blank" rel="noopener noreferrer">Mở trên YouTube ↗</a>
+          <button type="button" class="modal-close" data-close-modal aria-label="Đóng video hướng dẫn">×</button>
+        </div>
+      </div>
+      <div class="video-modal-frame" id="videoModalFrame"></div>
     </div>
   </div>
 

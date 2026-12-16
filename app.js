@@ -74,6 +74,7 @@
   ];
 
   const GITHUB_REPO = "HungLT04/phan-mem-ho-tro-van-phong";
+  const YOUTUBE_VIDEO_ID = "WlJIF9uPVGE";
   const DL_CACHE_KEY = "htvp_dl_stats_v1";
   const DL_CACHE_TTL_MS = 10 * 60 * 1000; // 10 phút
 
@@ -276,10 +277,49 @@
     selectItem(GALLERY_ITEMS[0]);
   }
 
-  // Modals (Buy Key + Lightbox)
+  // Modals (Buy Key + Lightbox + Video)
+  function buildYoutubeIframe(videoId) {
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+    iframe.title = "Hướng dẫn sử dụng Phần mềm hỗ trợ văn phòng v1.1.3";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.allowFullscreen = true;
+    return iframe;
+  }
+
+  function initVideo() {
+    const thumb = document.getElementById("inlineVideoThumb");
+    if (thumb) {
+      const fallbackUrl = `https://i.ytimg.com/vi/${YOUTUBE_VIDEO_ID}/hqdefault.jpg`;
+      const ensureCrispThumb = () => {
+        if (thumb.naturalWidth > 0 && thumb.naturalWidth <= 120 && thumb.src !== fallbackUrl) {
+          thumb.src = fallbackUrl;
+        }
+      };
+      thumb.addEventListener("error", () => {
+        if (thumb.src !== fallbackUrl) thumb.src = fallbackUrl;
+      });
+      thumb.addEventListener("load", ensureCrispThumb);
+      if (thumb.complete) ensureCrispThumb();
+    }
+
+    const stage = document.getElementById("inlineVideoStage");
+    const playBtn = document.getElementById("inlineVideoPlayBtn");
+    if (stage && playBtn) {
+      playBtn.addEventListener("click", () => {
+        const vid = stage.dataset.videoId || YOUTUBE_VIDEO_ID;
+        stage.innerHTML = "";
+        stage.appendChild(buildYoutubeIframe(vid));
+      });
+    }
+  }
+
   function initModals() {
     const buyModal = document.getElementById("buyModal");
     const lightboxModal = document.getElementById("lightboxModal");
+    const videoModal = document.getElementById("videoModal");
+    const videoModalFrame = document.getElementById("videoModalFrame");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxTitle = document.getElementById("lightboxTitle");
 
@@ -292,6 +332,9 @@
     function closeModal(el) {
       if (!el) return;
       el.classList.remove("open");
+      if (el === videoModal && videoModalFrame) {
+        videoModalFrame.innerHTML = "";
+      }
       if (!document.querySelector(".modal-backdrop.open")) {
         document.body.style.overflow = "";
       }
@@ -304,13 +347,25 @@
       });
     });
 
+    document.querySelectorAll(".js-open-video").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (videoModalFrame) {
+          videoModalFrame.innerHTML = "";
+          videoModalFrame.appendChild(buildYoutubeIframe(YOUTUBE_VIDEO_ID));
+        }
+        openModal(videoModal);
+      });
+    });
+
     document.querySelectorAll("[data-close-modal]").forEach((btn) => {
       btn.addEventListener("click", () => {
         closeModal(btn.closest(".modal-backdrop"));
       });
     });
 
-    [buyModal, lightboxModal].forEach((modal) => {
+    [buyModal, lightboxModal, videoModal].forEach((modal) => {
       if (!modal) return;
       modal.addEventListener("click", (e) => {
         if (e.target === modal) closeModal(modal);
@@ -321,6 +376,7 @@
       if (e.key === "Escape") {
         closeModal(buyModal);
         closeModal(lightboxModal);
+        closeModal(videoModal);
       }
     });
 
@@ -391,6 +447,7 @@
       loadDownloadCount();
     });
     initGallery();
+    initVideo();
     initModals();
   });
 })();
