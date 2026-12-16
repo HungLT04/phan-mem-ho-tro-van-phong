@@ -78,7 +78,7 @@
   const DL_CACHE_TTL_MS = 10 * 60 * 1000; // 10 phút
 
   let currentSha256 = FALLBACK_MANIFEST.sha256;
-  let downloadCountOffset = 0;
+  let downloadCountOffset = 2000;
 
   function formatDateVi(isoStr) {
     if (!isoStr) return "";

@@ -12,5 +12,6 @@
                      "url":  "https://github.com/HungLT04/phan-mem-ho-tro-van-phong/releases/download/v1.1.3/PhanMemHoTroVanPhong_NoiBo_1.1.3_x64-setup.exe",
                      "sha256":  "c8df4ca943909d2b8fa50a4a624f94af82f2f6a9e135be5c8b82cc7a9f29cde5"
                  },
-    "size_mb":  "215 MB"
+    "size_mb":  "215 MB",
+    "download_count_offset":  2000
 }
