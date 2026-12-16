@@ -1,0 +1,16 @@
+{
+    "version":  "1.1.3",
+    "notes":  "Phiên bản 1.1.3:\n- Bổ sung phân hệ Trợ lý AI: Tham mưu soạn thảo văn bản chuẩn NĐ 30 \u0026 Đảng HD 05 (tự nhận diện cơ quan ban hành khi tham mưu cho Đảng ủy/UBND/Cấp trên, phủ kín đề cương), Tóm tắt \u0026 Giải thích ý kiến chỉ đạo kèm trích xuất đầu việc có số hiệu văn bản, và Thẩm định \u0026 Duyệt văn bản tự động bôi sáng + gắn Note trực tiếp vào file Word.\n- Bổ sung OCR AI Online trong Công cụ PDF (đọc nhanh bản scan, xuất Word sát thể thức gốc) và hỗ trợ cấu hình nhiều API Key dự phòng.\n- Cho phép chọn chế độ cài đặt Internet (đầy đủ AI \u0026 tự động cập nhật) hoặc Ngoại tuyến Offline (bảo mật mạng nội bộ, khóa hoàn toàn AI \u0026 kết nối mạng).\n- Bổ sung hộp thoại Quản lý \u0026 Xóa Comment (tự động gỡ màu bôi vàng) trong Add-in Word, nâng cấp thanh tiến trình chuẩn hóa NĐ 30/HD 05, nâng cấp Trộn thư có xem trước \u0026 chỉnh sửa trực tiếp.\n- Bổ sung Popup xem chi tiết danh sách công việc khi bấm vào các chỉ số KPI, nâng cấp quét/dán ảnh QR, đồng bộ giao diện toàn phần mềm và sửa các lỗi nhỏ (mốc báo cáo 6 tháng, xác nhận xóa ghi chú, mở thư mục giải mã).",
+    "pub_date":  "2026-12-15T16:38:36Z",
+    "url":  "https://github.com/HungLT04/phan-mem-ho-tro-van-phong/releases/download/v1.1.3/PhanMemHoTroVanPhong_ThuongMai_1.1.3_x64-setup.exe",
+    "sha256":  "8543d8b12c83fcb77a6960a44e4af27c6b61bfe8c0fd18cf17f03f43d22b65e3",
+    "commercial":  {
+                       "url":  "https://github.com/HungLT04/phan-mem-ho-tro-van-phong/releases/download/v1.1.3/PhanMemHoTroVanPhong_ThuongMai_1.1.3_x64-setup.exe",
+                       "sha256":  "8543d8b12c83fcb77a6960a44e4af27c6b61bfe8c0fd18cf17f03f43d22b65e3"
+                   },
+    "internal":  {
+                     "url":  "https://github.com/HungLT04/phan-mem-ho-tro-van-phong/releases/download/v1.1.3/PhanMemHoTroVanPhong_NoiBo_1.1.3_x64-setup.exe",
+                     "sha256":  "c8df4ca943909d2b8fa50a4a624f94af82f2f6a9e135be5c8b82cc7a9f29cde5"
+                 },
+    "size_mb":  "215 MB"
+}
