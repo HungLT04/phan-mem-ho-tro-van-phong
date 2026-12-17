@@ -145,6 +145,7 @@
             </div>
             <h3>Trợ lý AI tham mưu &amp; duyệt bài</h3>
             <p>Tham mưu dự thảo chuẩn thể thức từ đề cương, tóm tắt công văn kèm trích xuất đầu việc, thẩm định dự thảo tự động bôi sáng và gắn Note góp ý trực tiếp vào file Word.</p>
+            <div class="feat-note">Cần thêm API Key (Gemini miễn phí)</div>
           </article>
 
           <article class="feat-card">
@@ -229,6 +230,10 @@
                 <span>Tự động kiểm tra và cập nhật phiên bản mới trực tiếp ngay trong phần mềm.</span>
               </li>
             </ul>
+            <div class="ai-key-callout">
+              <strong>Lưu ý để dùng AI:</strong> Muốn sử dụng <em>Trợ lý AI, OCR AI Online &amp; Chính tả AI</em>, bạn cần thêm <strong>API Key AI</strong> (tạo miễn phí Google Gemini hoặc dùng OpenAI) trong mục <strong>Cấu hình</strong>.
+              <a href="docs/HuongDanLayAPIKey.pdf" target="_blank" rel="noopener noreferrer">Xem hướng dẫn lấy API Key miễn phí (PDF) →</a>
+            </div>
           </div>
 
           <div class="mode-card mode-offline">
@@ -382,9 +387,24 @@
 
           <div class="step-card">
             <div class="step-num">3</div>
-            <h3>Chọn chế độ &amp; hoàn tất</h3>
-            <p>Chọn <strong>[Yes / Có]</strong> (Internet có AI) hoặc <strong>[No / Không]</strong> (Ngoại tuyến bảo mật), bấm Next → Install. Mở phần mềm từ Desktop và đóng Word/Excel để tự đồng bộ Add-in.</p>
+            <h3>Chọn chế độ &amp; nhập API Key (nếu dùng AI)</h3>
+            <p>Chọn <strong>[Yes / Có]</strong> (Internet có AI) hoặc <strong>[No / Không]</strong> (Ngoại tuyến), bấm Next → Install. Nếu dùng <strong>Trợ lý AI / OCR AI</strong>, hãy vào <strong>Cấu hình</strong> để thêm <strong>API Key</strong> (tạo miễn phí theo PDF bên dưới).</p>
           </div>
+        </div>
+
+        <div class="ai-info-box">
+          <div class="ai-info-content">
+            <div class="ai-info-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+              Quan trọng: Muốn sử dụng các chức năng AI cần thêm API Key
+            </div>
+            <p>
+              Các chức năng <strong>Trợ lý AI</strong> (tham mưu dự thảo, tóm tắt chỉ đạo, thẩm định văn bản), <strong>OCR AI Online</strong> và <strong>Chính tả AI</strong> chạy trực tiếp bằng API Key cá nhân của bạn nên <strong>không bị thu phí AI hằng tháng</strong> và đảm bảo riêng tư dữ liệu. Sau khi cài phần mềm ở Chế độ Internet, bạn chỉ cần vào <strong>Cấu hình → Cấu hình AI &amp; API Key</strong> và dán <strong>Google Gemini API Key miễn phí</strong> (tạo trong 2 phút, hỗ trợ nạp tối đa 5 Key dự phòng).
+            </p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="docs/HuongDanLayAPIKey.pdf" target="_blank" rel="noopener noreferrer">
+            Xem hướng dẫn lấy API Key (PDF)
+          </a>
         </div>
 
         <div class="warn-box">
@@ -441,14 +461,14 @@
             <span class="doc-action">Xem / Tải PDF →</span>
           </a>
 
-          <a class="doc-card" href="docs/HuongDanLayAPIKey.pdf" target="_blank" rel="noopener noreferrer">
+          <a class="doc-card doc-card-highlight" href="docs/HuongDanLayAPIKey.pdf" target="_blank" rel="noopener noreferrer">
             <div class="doc-left">
               <div class="doc-ico doc-ico-ai" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
               </div>
               <div>
-                <strong>Hướng dẫn lấy API Key AI miễn phí</strong>
-                <span>Từng bước tạo Google Gemini API Key dùng cho Trợ lý AI &amp; OCR Online</span>
+                <strong>Hướng dẫn lấy API Key AI miễn phí <span class="doc-pill">Bắt buộc để dùng AI</span></strong>
+                <span>Từng bước tạo Google Gemini API Key miễn phí trong 2 phút để dùng Trợ lý AI &amp; OCR Online</span>
               </div>
             </div>
             <span class="doc-action">Xem / Tải PDF →</span>
@@ -502,9 +522,9 @@
           </details>
 
           <details class="faq-item">
-            <summary>Dùng Trợ lý AI và OCR AI Online có phải đóng thêm tiền hằng tháng không?</summary>
+            <summary>Muốn dùng Trợ lý AI và OCR AI Online cần làm gì? Có tốn thêm phí không?</summary>
             <div class="faq-body">
-              <p>Phần mềm không thu thêm bất kỳ khoản phí AI nào. Bạn tự tạo <strong>Google Gemini API Key miễn phí</strong> (xem tệp PDF hướng dẫn ngay mục Cài đặt phía trên) hoặc dùng API Key OpenAI của riêng mình dán vào phần mềm. Hệ thống hỗ trợ nạp tối đa 5 API Key dự phòng để tự chuyển khi hết hạn mức.</p>
+              <p><strong>Để sử dụng các chức năng AI (Trợ lý AI, OCR AI Online, Chính tả AI), bạn bắt buộc phải thêm API Key AI cá nhân</strong> vào mục <strong>Cấu hình → Cấu hình AI &amp; API Key</strong> (và cài phần mềm ở Chế độ Internet). Phần mềm không thu thêm bất kỳ khoản phí AI nào — bạn có thể tự tạo <strong>Google Gemini API Key miễn phí</strong> chỉ trong 2 phút theo tệp PDF hướng dẫn ở mục Cài đặt phía trên (hoặc dùng OpenAI), và nạp tối đa 5 API Key dự phòng để tự chuyển khi hết hạn mức.</p>
             </div>
           </details>
 

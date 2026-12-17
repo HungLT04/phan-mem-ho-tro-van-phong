@@ -558,6 +558,18 @@ section.sec-alt {
   line-height: 1.58;
 }
 
+.feat-note {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #F3EEFF;
+  border: 1px solid #DDD6FE;
+  color: #6D28D9;
+  font-size: 12px;
+  font-weight: 700;
+}
+
 /* ===== Modes Comparison ===== */
 .modes-grid {
   display: grid;
@@ -649,6 +661,28 @@ section.sec-alt {
 
 .mode-online .check-list svg {
   color: var(--blue);
+}
+
+.ai-key-callout {
+  margin-top: 18px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--blue-tint);
+  border: 1px solid #C7D9FC;
+  font-size: 13.5px;
+  line-height: 1.58;
+  color: var(--ink);
+}
+
+.ai-key-callout a {
+  display: inline-block;
+  margin-top: 6px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.ai-key-callout a:hover {
+  text-decoration: underline;
 }
 
 /* ===== Gallery ===== */
@@ -889,6 +923,46 @@ section.sec-alt {
   word-break: break-all;
 }
 
+.ai-info-box {
+  background: #EEF4FF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ai-info-content {
+  flex: 1 1 520px;
+}
+
+.ai-info-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--blue-hover);
+  margin-bottom: 6px;
+}
+
+.ai-info-head svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.ai-info-box p {
+  margin: 0;
+  font-size: 14.2px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
 .warn-box {
   background: var(--amber-bg);
   border: 1px solid var(--amber-border);
@@ -1121,6 +1195,11 @@ section.sec-alt {
   transform: translateY(-2px);
 }
 
+.doc-card-highlight {
+  border-color: #BFD4FC;
+  background: linear-gradient(180deg, #F8FAFF 0%, #FFFFFF 100%);
+}
+
 .doc-left {
   display: flex;
   align-items: center;
@@ -1157,10 +1236,24 @@ section.sec-alt {
   margin-bottom: 2px;
 }
 
-.doc-left span {
+.doc-left > div > span {
   display: block;
   font-size: 13.5px;
   color: var(--muted);
+}
+
+.doc-left .doc-pill {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0 0 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--blue-tint);
+  border: 1px solid #C7D9FC;
+  color: var(--blue);
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .doc-action {
